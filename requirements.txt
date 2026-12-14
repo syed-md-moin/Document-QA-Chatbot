@@ -1,0 +1,10 @@
+dotenv
+langchain
+langchain-groq
+pymupdf
+streamlit
+cohere
+langchain-cohere
+langchain-community
+langchain-huggingface
+sentence-transformers
